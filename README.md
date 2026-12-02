@@ -42,8 +42,11 @@ C++ OpenCV OpenVINO Onnxruntime DirectML TensorRT ffmpeg OpenGL Vulkan Qt
 
 ---
 
+<!-- 
 ![whyb's GitHub stats](https://github-readme-stats-gules-omega.vercel.app/api?username=whyb&show_icons=true&theme=jolly&count_private=true&include_all_commits=true&show_icons=true&locale=cn)
 ![whyb's Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=whyb&layout=compact&hide_border=true&langs_count=10&theme=jolly&locale=cn)
+-->
+[![GitHub ghfind Roast](https://ghfind.com/api/card/mini/whyb?lang=zh)](https://ghfind.com/u/whyb?ref=badge)
 
 
 Feel free to explore my repositories, and don't hesitate to reach out if you want to collaborate or just chat about tech. Happy coding! 😄
